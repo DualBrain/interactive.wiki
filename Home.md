@@ -7,7 +7,7 @@ Welcome to the interactive wiki!
 - Need to get a current copy of this repo.
 - Need to install latest [node.js](https://nodejs.org/en/).
 - Need to also install [PowerShell "Core"](https://github.com/PowerShell/PowerShell).
-- 
+- Add DisableArcade = 1 to environment variables.
 
 ## Microsoft.DotNet.Interactive.CSharp
 
